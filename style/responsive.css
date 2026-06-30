@@ -1,0 +1,451 @@
+/* =======================================================
+   RESPONSIVE STYLES – shared across all pages
+   ======================================================= */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+.container {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* ---------- HAMBURGER MENU ---------- */
+.menu-btn {
+  display: none;
+  background: none;
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 4px;
+  color: white;
+  font-size: 22px;
+  padding: 4px 10px;
+  cursor: pointer;
+  margin-top: 2px;
+  line-height: 1;
+}
+.menu-btn:focus {
+  outline: none;
+}
+/* .nav-hidden {
+  display: none !important;
+} */
+.nav-hidden.show {
+  display: inline-block !important;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+  flex-wrap: wrap;
+  padding: 8px 5px;
+  gap: 4px;
+  align-items: center;
+}
+.logo {
+  width: 70px;
+  margin-top: -20px;
+  margin-bottom: -25px;
+}
+.logo img {
+  width: 100%;
+}
+
+/* searchbar – fluid */
+.searchbar {
+  flex: 1 1 auto;
+  min-width: 100px;
+}
+.searchbar input {
+  padding-right: 0 !important;
+  width: 100%;
+  min-width: 60px;
+}
+.searchbar .input {
+  flex: 1;
+}
+.items {
+  padding-left: 10px;
+  padding-right: 12px;
+  padding-top: 8px;
+}
+.searchicon {
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 5px;
+}
+
+/* ---------- NAV2 – flush with navbar, horizontal scroll ---------- */
+.nav2 {
+  overflow-x: auto;
+  white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  margin-top: -6px;
+}
+.nav2::-webkit-scrollbar {
+  display: none;
+}
+.nav2 > div {
+  flex-shrink: 0;
+  padding: 10px 8px;
+  margin-right: 10px;
+}
+
+/* ---------- FOOTER ---------- */
+footer p {
+  padding-left: 0;
+  text-align: center;
+}
+
+/* =======================================================
+   TABLET  (768px – 1199px)
+   ======================================================= */
+@media (max-width: 1199px) {
+  .row1, .row5, .row8 {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  .row1 {
+    margin-top: -180px;
+  }
+  .row1 .card1 , .row1 .card2, .row1 .card3, .row1 .card4,
+  .row5 .card1 , .row5 .card2, .row5 .card3, .row5 .card4,
+  .row8 .card1 , .row8 .card2, .row8 .card3, .row8 .card4 {
+    width: 100%;
+    height: auto;
+    min-height: 340px;
+    padding: 10px;
+  }
+  
+  
+  .card1{
+    display :block;
+  }
+  .fourcard{
+    margin-top: 20px;
+  }
+    
+  .card2 img{
+    object-fit: cover;
+    margin-top: 10px;
+    width: 100%;
+    height: 340px;
+  }
+ 
+  .navbar {
+    padding: 6px 4px;
+    gap: 2px;
+    min-height: 56px;
+  }
+  .nav2 {
+    top: 56px !important;
+  }
+  .banner {
+    margin-top: calc(56px + 40px) !important;
+  }
+  .menu-btn {
+    display: inline-block;
+  }
+  .nav-hidden {
+    display: none !important;
+  }
+  .location, .lang {
+    display: none !important;
+  }
+  .navbar .account, .navbar .order {
+    margin-top: 2px;
+  }
+  .navbar .account p, .navbar .order p {
+    font-size: 11px;
+    line-height: 8px;
+  }
+  .navbar .account h4, .navbar .order h4 {
+    font-size: 13px;
+  }
+  .top{
+    margin-top: 300px !important;
+  }
+}
+
+/* =======================================================
+   LARGE PHONE  (480px – 767px)
+   ======================================================= */
+@media (max-width: 767px) {
+  .row1, .row5, .row8 {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  .row1 {
+    margin-top: -100px;
+  }
+  .navbar {
+    gap: 2px;
+    min-height: 50px;
+  }
+  .logo {
+    width: 60px;
+  }
+  .cart img {
+    width: 22px;
+    margin-right: 5px;
+  }
+  .nav2 h4 {
+    font-size: 13px;
+  }
+  .nav2 {
+    top: 55px !important;
+  }
+  .banner {
+    margin-top: calc(50px + 40px) !important;
+  }
+  .menu-btn {
+    display: inline-block;
+  }
+  .location, .lang, .account, .order {
+    display: none !important;
+  }
+  .row1 .card1, .row1 .card2, .row1 .card3, .row1 .card4,
+  .row5 .card1, .row5 .card2, .row5 .card3, .row5 .card4,
+  .row8 .card1, .row8 .card2, .row8 .card3, .row8 .card4 {
+    width: 100%;
+    height: auto;
+    min-height: 340px;
+    padding: 12px;
+  }
+  .card2 img {
+    width: 100%;
+    height: auto;
+    max-height: 280px;
+    object-fit: contain;
+  }
+  .card1 .c1 img, .card1 .c2 img, .card1 .c3 img, .card1 .c4 img {
+    width: 100%;
+    height: auto;
+    max-width: 140px;
+  }
+  .card img {
+    width: 160px;
+    height: 130px;
+  }
+  footer p {
+    padding: 12px;
+    font-size: 12px;
+  }
+  /* hidden menu dropdown */
+  .nav-hidden.show {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: rgb(32, 34, 36);
+    flex-direction: column !important;
+    padding: 10px;
+    gap: 8px;
+    z-index: 999;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+  .nav-hidden.show .account,
+  .nav-hidden.show .order,
+  .nav-hidden.show .location,
+  .nav-hidden.show .lang {
+    display: flex !important;
+    margin-top: 0 !important;
+  }
+  .nav-hidden.show .lang {
+    margin-top: 0 !important;
+  }
+  .top{
+    margin-top: 200px !important;
+  }
+}
+
+/* =======================================================
+   SMALL PHONE  (< 480px)
+   ======================================================= */
+@media (max-width: 479px) {
+  .row1, .row5, .row8 {
+    grid-template-columns: 1fr !important;
+  }
+  .row1 {
+    margin-top: -60px;
+  }
+  .navbar {
+    flex-wrap: wrap;
+    min-height: 50px;
+  }
+  .searchbar {
+    order: 10;
+    flex: 0 0 100%;
+    margin-top: 4px;
+  }
+  .logo {
+    width: 50px;
+    margin-top: -15px;
+    margin-bottom: -20px;
+  }
+  
+  .nav2 h4 {
+    font-size: 11px;
+  }
+  .nav2 > div {
+    padding: 8px 5px;
+    margin-right: 5px;
+  }
+  .nav2 {
+    top: 95px !important;
+  }
+  .banner {
+    margin-top: calc(50px + 40px) !important;
+  }
+  .menu-btn {
+    display: inline-block;
+  }
+  .location, .lang, .account, .order {
+    display: none !important;
+  }
+  .row1 .card1, .row1 .card2, .row1 .card3, .row1 .card4,
+  .row5 .card1, .row5 .card2, .row5 .card3, .row5 .card4,
+  .row8 .card1, .row8 .card2, .row8 .card3, .row8 .card4 {
+    min-height: 300px;
+  }
+  .card img {
+    width: 120px;
+    height: 100px;
+  }
+  .card1 .c1 img, .card1 .c2 img, .card1 .c3 img, .card1 .c4 img {
+    max-width: 110px;
+  }
+  .row1 {
+    flex-direction: column !important;
+  }
+  .row1 .img {
+    width: 100% !important;
+    height: auto !important;
+  }
+  .nav-hidden.show {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: rgb(32, 34, 36);
+    flex-direction: column !important;
+    padding: 10px;
+    gap: 8px;
+    z-index: 999;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+  .nav-hidden.show .account,
+  .nav-hidden.show .order,
+  .nav-hidden.show .location,
+  .nav-hidden.show .lang {
+    display: flex !important;
+    margin-top: 0 !important;
+  }
+  .top{
+    margin-top: 200px !important;
+  }
+  .row8 ,.row5{
+    margin-left : -6px !important;
+  }
+}
+
+/* =======================================================
+   PRODUCT DETAIL PAGES (page1-5) – stack on medium
+   ======================================================= */
+@media (max-width: 899px) {
+  .row1 {
+    flex-direction: column !important;
+    padding: 15px 12px !important;
+  }
+  .row1 .img {
+    width: 100% !important;
+    height: auto !important;
+    justify-content: center;
+    margin-bottom: 10px;
+  }
+  .row1 .img img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    object-fit: contain;
+  }
+  .detail h1 {
+    font-size: 17px;
+  }
+  .detail h6 {
+    font-size: 30px;
+  }
+}
+
+/* =======================================================
+   SAB PAGES (sab1-5 style)
+   ======================================================= */
+@media (max-width: 1199px) {
+  .nav3 {
+    flex-wrap: wrap;
+    height: auto !important;
+    padding: 10px 0;
+  }
+  .nav3 .h6 {
+    margin-left: 20px !important;
+    margin-right: 10px !important;
+  }
+  .nav3 .side {
+    margin-left: 20px !important;
+    flex-wrap: wrap;
+  }
+  .imagetop {
+    flex-direction: column !important;
+  }
+  .imagetop .div1 {
+    width: 100% !important;
+    text-align: center;
+  }
+  .imagetop .div1 img {
+    max-width: 90%;
+    height: auto;
+  }
+  .imagetop .div2 {
+    width: 100% !important;
+    margin-left: 0 !important;
+    padding: 0 15px;
+  }
+  .imagetop .div3 {
+    width: 100% !important;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 0 15px;
+  }
+  .colume1, .colume2 {
+    width: 100% !important;
+    max-width: 400px;
+    margin-left: 0 !important;
+  }
+}
+@media (max-width: 479px) {
+  .div2 h2 { font-size: 16px; }
+  .div2 .bulit li { font-size: 13px; }
+  .colume1 h1 { font-size: 20px; }
+  .colume1 .number { width: 100% !important; }
+  .colume1 .bt, .colume1 #bt {
+    width: 100%;
+    margin-left: 0 !important;
+    padding: 10px !important;
+  }
+}
+
+/* ---------- HORIZONTAL SCROLL SECTIONS ---------- */
+.row3, .row4, .row6, .row7, .row9, .row10, .row11 {
+  width: 100% !important;
+  margin-left: 0 !important;
+  padding-left: 10px !important;
+  padding-right: 10px !important;
+}

@@ -1,0 +1,24 @@
+/* Bootstrap overrides / helpers for this repo */
+:root{
+  --page-bg: rgb(194, 191, 191);
+}
+
+body{ background-color: var(--page-bg); }
+
+/* keep spacing under fixed navbar */
+.navbar, .nav2{ z-index: 999; }
+
+/* Make the Amazon-like fixed navbar not collide */
+.container{ background-color: var(--page-bg); }
+
+/* Generic responsive card/image behaviour for existing markup */
+[class*="row"], section{ box-sizing: border-box; }
+
+img{ max-width: 100%; height: auto; }
+
+/* Ensure product page columns stack nicely */
+.row1{ display:flex; gap: 16px; }
+@media (max-width: 768px){
+  .row1{ flex-direction: column; padding-left: 10px; padding-right: 10px; }
+}
+

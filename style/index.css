@@ -1,0 +1,736 @@
+
+
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+body{
+    background-color: rgb(194, 191, 191);
+}
+.container{
+    background-color: rgb(194, 191, 191);
+}
+
+.navbar{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgb(32, 34, 36);
+    justify-content: space-between;
+    padding: 10px 5px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+}
+.logo {
+    width:90px;
+    margin-top: -25px;
+    margin-bottom: -30px;
+}
+.logo img{
+    width: 100%;
+
+}
+
+.location{
+    color: white; 
+}
+.location p{
+    font-size: small;
+    line-height: 10px;
+}
+
+.location img{
+    width: 17px;
+    margin-top: 12px;
+    
+}
+.items{
+    background-color: rgb(207, 200, 200);
+    justify-content: center;
+    padding: 5px;
+    padding-top: 10px;
+    border-radius: 5px 0 0 5px;
+    padding-left: 15px;
+    padding-right: 20px;
+}
+.searchbar{
+   display: flex;
+   height: 100%;
+   
+}
+.searchbar:hover{
+    border: 2px solid orange;
+   border-radius: 7px;
+    
+}
+.searchbar  input{
+    border: 0px ;
+    outline: 0px;
+    padding-top: 12px;
+    padding-bottom: 5px;
+    padding-right: 0;
+    margin-left: 5px;
+    width: 100%;
+    min-width: 60px;
+
+}
+.searchbar  .input{
+    width: 100%;
+    background-color: white;
+}
+
+.items span p{
+   
+   font-weight: 500; 
+
+}
+
+
+
+.searchicon{
+    background-color: rgb(244, 186, 79);
+    justify-content: center;
+    padding: 5px;
+    padding-top: 7px;
+    border-radius: 0 5px 5px 0;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.searchicon span img{
+    width: 25px;
+}
+.lang{
+    display: flex;
+}
+.lang span{
+    margin-top: 10px;
+    color: white;
+}
+.lang img{
+    width: 20px;
+    height: 20px;
+    margin-top: 10px;
+    margin-right: 5px;
+}
+.account{
+    margin-top: 5px;
+    color: white;
+}
+.account p{
+    font-size: 13px;
+    line-height: 10px;
+}
+.order{
+    margin-top: 5px;
+    color: white;
+}
+.order p{
+    font-size: 13px;
+    line-height: 10px;
+}
+
+.cart img{
+    width: 25px;
+    margin-right: 20px;
+    margin-top: 5px;
+}
+
+
+
+
+
+/*============================= navbar end ============================*/
+
+
+/*============================= navbar2 start ============================*/
+.nav2{
+    display: none;
+    display: flex;
+    background-color: rgb(44, 54, 71);
+    color: white;
+    position: fixed;
+    top: 60px;
+    width: 100%;
+ 
+    
+}
+.all{
+    padding: 12px 5px;
+    display: flex;
+    margin-right: 20px;
+    padding-left: 15px;
+    
+    
+}
+.all img{
+   width: 20px;
+   justify-content: space-between;
+   
+   
+}
+.all h4{
+    margin-left: 10px;
+}
+
+.all:hover{
+    border: 1.5px solid white;
+    
+}
+
+
+
+.today{
+    padding: 12px 5px;
+    margin-right: 20px;
+   
+}
+.today:hover{
+    border: 1.5px solid white;
+    
+}
+.Coustomer{
+    padding: 12px 5px;
+    margin-right: 20px;
+   
+}
+.Coustomer:hover{
+    
+    border: 1.5px solid white;
+    
+}
+.Rigistry{
+    padding: 12px 5px;
+    margin-right: 20px;
+  
+}
+.Rigistry:hover{
+    border: 1.5px solid white;
+    
+}
+.Gift {
+    padding: 12px 5px;
+    margin-right: 20px;
+   
+}
+.Gift:hover{
+    border: 1.5px solid white;
+    
+}
+.Sell{
+    padding: 12px 5px;
+    margin-right: 20px;
+    
+}
+.Sell:hover{
+    border: 1.5px solid white;
+    
+}
+.banner{
+    margin-top: 90px;
+}
+.banner img{
+    margin-top: 0;
+    width: 100%;
+    animation-name: moving;
+    animation-duration: 5s;
+    animation-delay: 2s;
+}
+
+
+
+
+/*============================= nav2 end ============================*/
+
+/*============================= row1 start ============================*/
+
+.row1{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    row-gap: 10px;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: space-between;
+    padding-left: 15px;
+    margin-bottom: 10px;
+    margin-top: -270px;
+}
+.card1{
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    width: 300px;
+    height: 440px;
+    background-color:white;
+    padding: 15px 21px;
+    
+}
+.fourcard{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    background-color:white;
+    
+}
+
+
+
+
+.card1 .c1 img{
+    object-fit: cover;
+    width: 126px;
+    height: 110px;
+}
+
+
+.card1 .c2 img{
+    object-fit: cover;
+    width: 126px;
+    height: 110px;
+   
+}
+
+.card1 .c3 img{
+    object-fit: cover;
+    width: 126px;
+    height: 110px;
+}
+.card1 .c4 img{
+    object-fit: cover;
+    width: 126px;
+    height: 110px;
+   
+}
+
+.card1 p{
+    font-size: small;
+    
+}
+.card1 .shope{
+    font-size: small;
+    color: rgb(0, 111, 156);
+    margin-top: 40px;
+    text-decoration: none;
+    
+}
+
+.card3{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    width: 300px;
+    height: 440px;
+    background-color:white;
+    padding: 15px;
+}
+
+.card3 .c1 img{
+    object-fit: cover;
+    width: 130px;
+    height: 120px;
+}
+
+
+.card3 .c2 img{
+    object-fit: cover;
+    width: 130px;
+    height: 120px;
+}
+.card3 .c3 img{
+    object-fit: cover;
+    width: 130px;
+    height: 120px;
+}
+.card3 .c4 img{
+    object-fit: cover;
+    width: 130px;
+    height: 120px;
+}
+
+.card3 p{
+    font-size: small;
+    
+}
+.card3 .shope{
+    font-size: small;
+    color: rgb(0, 111, 156);
+    margin-top: 40px;
+    text-decoration: none;
+    
+}
+
+
+
+.card2{
+    width: 300px;
+    height: 440px;
+    background-color:white;
+    padding: 15px 10px;
+}
+.card2 img{
+    object-fit: cover;
+    margin-top: 10px;
+    width: 280px;
+    height: 340px;
+}
+.card2 p{
+    font-size: small;
+    margin-top: 20px;
+    
+}
+.card2 .shope{
+    font-size: small;
+    color: rgb(0, 111, 156);
+    margin-top: 100px;
+    text-decoration: none;
+    padding-top: 50px;
+}
+
+.card4{
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: 15px;
+    background-color:white;
+    padding: 15px 10px;
+    width: 300px;
+    height: 440px;
+    gap: 5px;
+}
+
+.card4 .c1 img{
+    object-fit: cover;
+    width: 100%;
+}
+
+
+.card4 .c2 img{
+    object-fit: cover;
+    width: 90px;
+    height: 90px;
+}
+.card4 .c3 img{
+    object-fit: cover;
+    width: 90px;
+    height: 90px;
+}
+.card4 .c4 img{
+    object-fit: cover;
+    width: 90px;
+    height: 90px;
+}
+.card4 p{
+    font-size: small;
+    
+}
+.card4 .shope{
+    font-size: small;
+    color: rgb(0, 111, 156);
+    margin-top: 40px;
+    text-decoration: none;
+}
+
+/*============================= row1 end ============================*/
+
+/*============================= row2 start ============================*/
+/* 
+.row2{
+
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 100%;
+    padding-left: 15px;
+    margin-bottom: 10px;
+   
+} */
+
+/*============================= row2 end ============================*/
+
+
+/*============================= row3 start ============================*/
+
+.row3{
+    display: flex;
+    flex-wrap: wrap;
+    width: 97.6%;
+    padding-left: 15px;
+    margin-bottom: 10px;
+    background-color: white;
+    margin-left: 15px;
+    padding: 15px;
+    
+}
+ .card{
+    display: flex;
+    overflow: auto;
+    white-space: nowrap;
+}
+
+.card img{
+    width: 250px;
+    height: 200px;
+    margin-left: 20px;
+    padding: 15px 5px;
+}
+
+
+
+/*============================= row3 end ============================*/
+
+/*============================= row4 start ============================*/
+
+.row4{
+    display: flex;
+    flex-wrap: wrap;
+    width: 97.6%;
+    padding-left: 15px;
+    margin-bottom: 10px;
+    background-color: white;
+    margin-left: 15px;
+    padding: 15px;
+    
+}
+
+
+
+/*============================= row5 start ============================*/
+
+.row5{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 5px;
+    flex-wrap: wrap;
+    width: 99.3%;
+    justify-content: space-between;
+    padding-left: 15px;
+    margin-bottom: 10px;
+    
+}
+/*============================= row6 start ============================*/
+
+.row6{
+    display: flex;
+    flex-wrap: wrap;
+    width: 97.6%;
+    padding-left: 15px;
+    margin-bottom: 10px;
+    background-color: white;
+    margin-left: 15px;
+    padding: 15px;
+    
+}
+
+.card{
+    display: flex;
+}
+.row6 .c1{
+    padding-left: 20px;
+    padding: 20px;
+    width: 100%;
+    height: 100%;
+}
+.row6  .c1 img{
+    width: 200px;
+   height: 200px;
+}
+
+.row6 .c2{
+    padding: 20px;
+    width: 100%;
+    height: 100%;
+}
+.row6  .c2 img{
+    width: 150px;
+    height: 200px;
+}
+.row6 .c3{
+    padding: 20px;
+    width: 100%;
+    height: 100%;
+}
+.row6  .c3 img{
+    width: 100px;
+   height: 200px;
+}
+
+.row6 .c4{
+    padding: 30px;
+    width: 100%;
+    height: 100%;
+}
+.row6  .c4 img{
+    width: 200px;
+   height: 200px;
+}
+
+.row6 .c5{
+    padding: 20px;
+    width: 100%;
+    height: 100%;
+}
+.row6  .c5 img{
+    width: 100px;
+   height: 200px;
+}
+.row6 .c6
+{
+    padding: 20px;
+    width: 100%;
+    height: 100%;
+}
+.row6  .c6 img{
+    width: 200px;
+   height: 200px;
+}
+
+
+
+/*============================= row7 start ============================*/
+
+
+
+.row7{
+    display: flex;
+    flex-wrap: wrap;
+    width: 97.6%;
+    padding-left: 15px;
+    margin-bottom: 10px;
+    background-color: white;
+    margin-left: 15px;
+    padding: 15px;
+    
+}
+.card{
+    display: flex;
+    overflow: auto;
+    white-space: nowrap;
+}
+
+.row7 .c1{
+    padding-left: 20px;
+    padding: 20px;
+    width: 250px;
+    height: 100px;
+}
+.row7  .c1 img{
+    object-fit: cover;
+    width: 150px;
+    height: 200px;
+}
+
+.row7 .c2{
+    padding: 20px;
+    width: 100%;
+    height: 100%;
+}
+.row7  .c2 img{
+    object-fit: cover;
+    width: 150px;
+    height: 200px;
+}
+.row7 .c3{
+    padding: 20px;
+    width: 100%;
+    height: 100%;
+}
+.row7  .c3 img{
+    width: 150px;
+   height: 200px;
+}
+
+.row7 .c4{
+    padding: 30px;
+    width: 100%;
+    height: 100%;
+}
+.row7  .c4 img{
+    width: 200px;
+   height: 200px;
+}
+
+.row7 .c5{
+    padding: 20px;
+    width: 100%;
+    height: 100%;
+}
+.row7  .c5 img{
+    width: 150px;
+   height: 200px;
+}
+.row7 .c6
+{
+    padding: 20px;
+    width: 100%;
+    height: 100%;
+}
+.row7  .c6 img{
+    width: 150px;
+   height: 200px;
+}
+
+.price{
+    width: 100%;
+    margin-top: 25px;
+}
+
+/*============================= row8 start ============================*/
+
+.row8{
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 5px;
+    flex-wrap: wrap;
+    width: 99.3%;
+    justify-content: space-between;
+    padding-left: 15px;
+    margin-bottom: 10px;
+    
+}
+
+
+.row9,.row11{
+    display: flex;
+    flex-wrap: wrap;
+    width: 97.6%;
+    padding-left: 15px;
+    margin-bottom: 10px;
+    background-color: white;
+    margin-left: 15px;
+    padding: 15px;
+    
+}
+.row10{
+    display: flex;
+    flex-wrap: wrap;
+    width: 97.6%;
+    padding-left: 15px;
+    /* margin-bottom: 10px; */
+    background-color: white;
+    margin-left: 15px;
+    padding: 15px;
+    
+}
+/*============================= footer start ============================*/
+
+footer{
+    background-color: rgb(56, 68, 89);
+    color: white;
+    /* margin-bottom: 10px; */
+    width: 100%;
+    height: 100%;
+}
+footer p{
+    padding: 15px;
+    font-size: small;
+    padding-left: 47%;
+}
+footer:hover{
+    background-color:  rgb(60, 74, 99);
+}
+
+/*============================= footer end ============================*/
